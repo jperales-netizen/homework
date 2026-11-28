@@ -14,6 +14,9 @@
 </head>
 <body>
     <header>
+        <button id="theme-toggle" type="button">
+    Light Mode
+</button>
     <h1 class="rubik-glitch-regular"> my sim racing journey </h1>
     </header>
 
@@ -26,6 +29,13 @@
         <section id="about" class="content-card">
             <h2>About Sim Racing</h2>
             <p>Welcome to my sim racing journey! I'm excited to share my experiences and insights with you.ive been sim racing for a year but i started drifting 2 years before that with a crappy logitech g29</p>
+        <h3>Racing Tips</h3>
+
+<p id="racing-tip">Click below for a racing tip!</p>
+
+<button id="tip-button" type="button">
+    Next Racing Tip
+</button>
         </section>
 
         <section id="setup" class="content-card">
@@ -52,16 +62,25 @@
         <section id="goals" class="content-card">
             <h2>My Goals</h2>
             <p>Here are some of my goals in sim racing:</p>
-            <ol>
+            <ol id="goals-list"></ol>
                 <li>Improve lap times in iracing</li>
                 <li>Win a local championship</li>
                 <li>Compete in a professional sim racing series</li>
             </ol>
+            <label for="goal-input">New Racing Goal</label>
+
+<input type="text" id="goal-input"
+       placeholder="Enter a racing goal">
+
+<button id="add-goal" type="button">
+    Add Goal
+</button>
         </section>
     </main>
     <footer>
         <p>created by josh for my html assignment</p>
     
     </footer>
+<script src="script.js"></script>
 </body>
 </html>

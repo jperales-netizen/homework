@@ -133,3 +133,129 @@ footer {
 .content-card p,
 .content-card li {
   color: #203040;
+}
+  header {
+    position: relative;
+}
+
+#theme-toggle {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 8px 16px;
+    background-color: #ffcc42;
+    color: #102a43;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#theme-toggle:hover {
+    background-color: #ffffff;
+}
+/* Light mode */
+body.light-mode {
+    background-color: #e8edf2;
+    color: #203040;
+}
+
+body.light-mode header,
+body.light-mode nav,
+body.light-mode footer {
+    background-color: #ffffff;
+    color: #203040;
+}
+
+body.light-mode nav a {
+    color: #203040;
+}
+
+body.light-mode .content-card {
+    background-color: #ffffff;
+    color: #203040;
+}
+
+/* Dark mode cards */
+body:not(.light-mode) .content-card {
+    background-color: #243447;
+    color: #ffffff;
+}
+
+body:not(.light-mode) .content-card p,
+body:not(.light-mode) .content-card li {
+    color: #ffffff;
+}
+
+/* Smooth theme transition */
+body, header, nav, footer, .content-card {
+    transition: background-color 0.3s, color 0.3s;
+}
+body:not(.light-mode) .content-card {
+    background-color: #243447 !important;
+    color: #ffffff !important;
+}
+
+body:not(.light-mode) .content-card h2,
+body:not(.light-mode) .content-card p,
+body:not(.light-mode) .content-card li {
+    color: #ffffff !important;
+}
+#tip-button {
+    background-color: #ffcc42;
+    color: #102a43;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#tip-button:hover {
+    background-color: #ff9900;
+    transform: scale(1.05);
+}
+
+#tip-button:active {
+    transform: scale(0.95);
+}
+#goal-input {
+    padding: 10px;
+    border: 2px solid #ffcc42;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #203040;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#add-goal {
+    background-color: #ffcc42;
+    color: #102a43;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#add-goal:hover {
+    background-color: #ff9900;
+}
+
+.remove-goal {
+    background-color: #dc3545;
+    color: white;
+    padding: 5px 10px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.remove-goal:hover {
+    background-color: #b91c1c;
+}
